@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+uploads/
+backups/
+*.egg-info/
+.env
+exfiltrated_*
+attack_report.txt
+cookies.txt
