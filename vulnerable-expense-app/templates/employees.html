@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Employee Directory{% endblock %}
+
+{% block content %}
+<h2>Employee Directory</h2>
+
+{% if employees %}
+<div class="employees-grid">
+    {% for employee in employees %}
+    <div class="employee-card">
+        <h3>{{ employee.full_name }}</h3>
+        <p><strong>Username:</strong> {{ employee.username }}</p>
+        <p><strong>Email:</strong> {{ employee.email }}</p>
+        <p><strong>Phone:</strong> {{ employee.phone }}</p>
+        <p><strong>Department:</strong> {{ employee.department }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<p>No employee data available.</p>
+{% endif %}
+
+<div class="actions">
+    <a href="{{ url_for('index') }}" class="btn-secondary">Back to Dashboard</a>
+</div>
+{% endblock %}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "full_name": "Alice Administrator",
+    "email": "admin@company.local",
+    "phone": "555-0101",
+    "ssn": "123-45-6789",
+    "salary": 95000,
+    "department": "IT",
+    "address": "123 Main St, Springfield, IL 62701",
+    "emergency_contact": "Bob Administrator (555-0102)"
+  },
+  {
+    "id": 2,
+    "username": "jsmith",
+    "full_name": "John Smith",
+    "email": "jsmith@company.local",
+    "phone": "555-0201",
+    "ssn": "234-56-7890",
+    "salary": 65000,
+    "department": "Sales",
+    "address": "456 Oak Ave, Springfield, IL 62702",
+    "emergency_contact": "Jane Smith (555-0202)",
+    "credit_card": "4532-1234-5678-9010"
+  },
+  {
+    "id": 3,
+    "username": "mjones",
+    "full_name": "Mary Jones",
+    "email": "mjones@company.local",
+    "phone": "555-0301",
+    "ssn": "345-67-8901",
+    "salary": 72000,
+    "department": "Marketing",
+    "address": "789 Pine Rd, Springfield, IL 62703",
+    "emergency_contact": "Michael Jones (555-0302)"
+  },
+  {
+    "id": 4,
+    "username": "bwilliams",
+    "full_name": "Bob Williams",
+    "email": "bwilliams@company.local",
+    "phone": "555-0401",
+    "ssn": "456-78-9012",
+    "salary": 85000,
+    "department": "Operations",
+    "address": "321 Elm St, Springfield, IL 62704",
+    "emergency_contact": "Barbara Williams (555-0402)",
+    "bank_account": "9876543210"
+  }
+]
